@@ -10,9 +10,7 @@ int main(){
 
     for(int i = a; i >= 0; --i){
         ans += (n[a-i] - '0') * pow(2, i);
-
     }
-
     cout << ans;
 
     return 0;
